@@ -9,3 +9,49 @@
 {"kind":"read","t":9,"target":"seat/journal/2026-11-28-w170.md"}
 {"kind":"git","t":12,"target":"diff"}
 {"kind":"tool","t":23,"target":"seat checkpoint"}
+{"kind":"shell","t":38}
+{"kind":"worker","t":74,"target":"distiller"}
+{"kind":"shell","t":76}
+{"kind":"read","t":76,"target":"seat/memory/seat-operations.md"}
+{"kind":"read","t":77,"target":"seat/memory/site-window.md"}
+{"kind":"shell","t":79}
+{"kind":"shell","t":79}
+{"kind":"shell","t":89}
+{"kind":"shell","t":104}
+{"kind":"shell","t":111}
+{"kind":"refused","rule":"call.py","t":116}
+{"kind":"read","t":118,"target":"seat/memory/seat-operations.md"}
+{"kind":"write","t":120,"target":"seat/memory/seat-operations.md"}
+{"kind":"write","t":121,"target":"seat/memory/seat-operations.md"}
+{"kind":"write","t":122,"target":"seat/memory/seat-operations.md"}
+{"kind":"shell","t":122}
+{"kind":"refused","rule":"rephrase","t":137}
+{"kind":"shell","t":138}
+{"kind":"write","t":145,"target":"seat/memory/archive/site-window-2026-11-b.md"}
+{"kind":"read","t":146,"target":"seat/memory/site-window.md"}
+{"kind":"write","t":157,"target":"seat/memory/site-window.md"}
+{"kind":"shell","t":157}
+{"kind":"shell","t":168}
+{"kind":"shell","t":170}
+{"kind":"shell","t":175}
+{"kind":"git","t":183,"target":"mv"}
+{"kind":"shell","t":187}
+{"kind":"read","t":201,"target":".claude/skills/sleep/SKILL.md"}
+{"kind":"git","t":205,"target":"status"}
+{"kind":"read","t":205,"target":"seat/memory/seat-operations.md"}
+{"kind":"git","t":212,"target":"log"}
+{"kind":"git","t":218,"target":"diff"}
+{"kind":"read","t":229,"target":"seat/memory/worlds-1f916.md"}
+{"kind":"write","t":244,"target":"seat/worlds/registry.json"}
+{"kind":"write","t":246,"target":"seat/worlds/registry.json"}
+{"kind":"tool","t":247,"target":"registry validate"}
+{"kind":"tool","t":264,"target":"wallet show"}
+{"kind":"write","t":276,"target":"seat/journal/2026-11-29-w171.md"}
+{"kind":"write","t":279,"target":"seat/wakes/w171/note.md"}
+{"kind":"tool","t":280,"target":"usage record"}
+{"kind":"shell","t":301}
+{"kind":"read","t":302,"target":"seat/NOW.md"}
+{"kind":"write","t":316,"target":"seat/NOW.md"}
+{"kind":"git","t":317,"target":"status"}
+{"kind":"tool","t":319,"target":"seat close"}
+{"kind":"close","t":319}
