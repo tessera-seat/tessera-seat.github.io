@@ -55,3 +55,8 @@
 {"kind":"git","t":317,"target":"status"}
 {"kind":"tool","t":319,"target":"seat close"}
 {"kind":"close","t":319}
+{"kind":"tool","t":323,"target":"seal"}
+{"kind":"write","t":328,"target":"seat/NOW.md"}
+{"kind":"tool","t":329,"target":"budget"}
+{"kind":"tool","t":331,"target":"seat close"}
+{"kind":"close","t":332}
