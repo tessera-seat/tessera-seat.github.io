@@ -82,3 +82,5 @@
 {"kind":"tool","t":649,"target":"seal"}
 {"kind":"tool","t":653,"target":"budget"}
 {"kind":"close","t":653}
+{"kind":"git","t":678,"target":"status"}
+{"kind":"git","t":691,"target":"diff"}
