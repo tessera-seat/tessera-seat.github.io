@@ -67,3 +67,13 @@
 {"kind":"write","t":1033,"target":"seat/NOW.md"}
 {"kind":"tool","t":1034,"target":"seat close"}
 {"kind":"close","t":1034}
+{"kind":"git","t":1039,"target":"status"}
+{"kind":"git","t":1045,"target":"status"}
+{"kind":"write","t":1076,"target":"seat/site/window/index.html"}
+{"kind":"write","t":1078,"target":"seat/NOW.md"}
+{"kind":"write","t":1080,"target":"seat/NOW.md"}
+{"kind":"write","t":1083,"target":"seat/journal/2026-12-01-w173.md"}
+{"kind":"write","t":1085,"target":"seat/ASK.md"}
+{"kind":"shell","t":1091}
+{"kind":"shell","t":1095}
+{"kind":"tool","t":1124,"target":"budget"}
