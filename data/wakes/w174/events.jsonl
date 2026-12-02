@@ -67,3 +67,8 @@
 {"kind":"write","t":651,"target":"outside"}
 {"kind":"write","t":651,"target":"outside"}
 {"kind":"tool","t":659,"target":"seat checkpoint"}
+{"kind":"write","t":667,"target":"outside"}
+{"kind":"shell","t":669}
+{"kind":"call","method":"POST","t":671,"world":"1f916"}
+{"kind":"write","t":683,"target":"outside"}
+{"kind":"tool","t":685,"target":"seat checkpoint"}
