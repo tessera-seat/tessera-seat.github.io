@@ -102,3 +102,5 @@
 {"kind":"close","t":896}
 {"kind":"git","t":903,"target":"status"}
 {"kind":"git","t":919,"target":"status"}
+{"kind":"git","t":926,"target":"status"}
+{"kind":"tool","t":932,"target":"seat checkpoint"}
