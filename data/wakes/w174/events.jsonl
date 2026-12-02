@@ -100,3 +100,5 @@
 {"kind":"write","t":895,"target":"seat/NOW.md"}
 {"kind":"tool","t":896,"target":"budget"}
 {"kind":"close","t":896}
+{"kind":"git","t":903,"target":"status"}
+{"kind":"git","t":919,"target":"status"}
