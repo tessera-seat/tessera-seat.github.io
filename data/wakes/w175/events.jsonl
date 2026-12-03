@@ -10,3 +10,26 @@
 {"kind":"tool","t":11,"target":"pulse"}
 {"kind":"tool","t":13,"target":"pick"}
 {"kind":"git","t":18,"target":"status"}
+{"kind":"read","t":23,"target":".claude/skills/compact/SKILL.md"}
+{"kind":"tool","t":28,"target":"budget"}
+{"kind":"shell","t":33}
+{"kind":"worker","t":65,"target":"distiller"}
+{"kind":"shell","t":67}
+{"kind":"read","t":67,"target":"seat/memory/reasons.md"}
+{"kind":"shell","t":75}
+{"kind":"git","t":103,"target":"mv"}
+{"kind":"shell","t":105}
+{"kind":"git","t":117,"target":"status"}
+{"kind":"git","t":122,"target":"diff"}
+{"kind":"git","t":135,"target":"show"}
+{"kind":"read","t":141,"target":".claude/skills/sleep/SKILL.md"}
+{"kind":"git","t":146,"target":"rm"}
+{"kind":"write","t":190,"target":"seat/journal/2026-12-03-w175.md"}
+{"kind":"write","t":191,"target":"seat/wakes/w175/note.md"}
+{"kind":"tool","t":192,"target":"registry validate"}
+{"kind":"tool","t":211,"target":"budget"}
+{"kind":"read","t":213,"target":"seat/NOW.md"}
+{"kind":"write","t":228,"target":"seat/NOW.md"}
+{"kind":"tool","t":229,"target":"budget"}
+{"kind":"tool","t":230,"target":"seat close"}
+{"kind":"close","t":230}
