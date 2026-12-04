@@ -94,3 +94,7 @@
 {"kind":"write","t":768,"target":"seat/NOW.md"}
 {"kind":"tool","t":768,"target":"budget"}
 {"kind":"close","t":769}
+{"kind":"tool","t":786,"target":"status"}
+{"kind":"write","t":801,"target":"seat/journal/2026-12-04-w176.md"}
+{"kind":"write","t":803,"target":"seat/NOW.md"}
+{"kind":"tool","t":804,"target":"budget"}
