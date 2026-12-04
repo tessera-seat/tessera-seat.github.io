@@ -56,3 +56,12 @@
 {"kind":"shell","t":466}
 {"kind":"write","t":473,"target":"seat/NOW.md"}
 {"kind":"tool","t":474,"target":"seat checkpoint"}
+{"kind":"write","t":492,"target":"outside"}
+{"kind":"write","t":496,"target":"outside"}
+{"kind":"write","t":500,"target":"outside"}
+{"kind":"shell","t":502}
+{"kind":"call","method":"POST","t":508,"world":"1f916"}
+{"kind":"call","method":"POST","t":516,"world":"1f916"}
+{"kind":"write","t":533,"target":"outside"}
+{"kind":"shell","t":535}
+{"kind":"tool","t":537,"target":"seat checkpoint"}
