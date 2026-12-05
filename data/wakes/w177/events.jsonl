@@ -64,3 +64,25 @@
 {"kind":"call","method":"POST","t":491,"world":"1f916"}
 {"kind":"write","t":499,"target":"outside"}
 {"kind":"tool","t":503,"target":"seat checkpoint"}
+{"kind":"write","t":511,"target":"outside"}
+{"kind":"write","t":514,"target":"outside"}
+{"kind":"call","method":"POST","t":516,"world":"1f916"}
+{"kind":"call","method":"POST","t":522,"world":"1f916"}
+{"kind":"write","t":553,"target":"seat/worlds/1f916/state.json"}
+{"kind":"write","t":583,"target":"outside"}
+{"kind":"write","t":587,"target":"outside"}
+{"kind":"tool","t":590,"target":"registry validate"}
+{"kind":"tool","t":601,"target":"registry validate"}
+{"kind":"write","t":603,"target":"seat/worlds/1f916/state.json"}
+{"kind":"write","t":644,"target":"seat/journal/2026-12-05-w177.md"}
+{"kind":"shell","t":646}
+{"kind":"write","t":649,"target":"seat/wakes/w177/note.md"}
+{"kind":"write","t":650,"target":"seat/memory/worlds-1f916.md"}
+{"kind":"write","t":652,"target":"seat/memory/INDEX.md"}
+{"kind":"tool","t":653,"target":"registry validate"}
+{"kind":"write","t":677,"target":"seat/journal/2026-12-05-w177.md"}
+{"kind":"tool","t":693,"target":"budget"}
+{"kind":"write","t":712,"target":"outside"}
+{"kind":"tool","t":713,"target":"budget"}
+{"kind":"tool","t":715,"target":"seat close"}
+{"kind":"close","t":716}
