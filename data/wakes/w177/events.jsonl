@@ -89,3 +89,5 @@
 {"kind":"tool","t":721,"target":"seal"}
 {"kind":"tool","t":727,"target":"budget"}
 {"kind":"close","t":727}
+{"kind":"tool","t":733,"target":"status"}
+{"kind":"tool","t":755,"target":"budget"}
