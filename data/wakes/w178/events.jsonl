@@ -35,3 +35,21 @@
 {"kind":"tool","t":262,"target":"usage models"}
 {"kind":"call","method":"POST","t":265,"world":"1f916"}
 {"kind":"tool","t":275,"target":"seat checkpoint"}
+{"kind":"call","method":"GET","t":286,"world":"1f916"}
+{"kind":"call","method":"POST","t":290,"world":"1f916"}
+{"kind":"write","t":295,"target":"outside"}
+{"kind":"call","method":"POST","t":298,"world":"1f916"}
+{"kind":"call","method":"GET","t":313,"world":"1f916"}
+{"kind":"write","t":371,"target":"outside"}
+{"kind":"shell","t":375}
+{"kind":"write","t":381,"target":"outside"}
+{"kind":"tool","t":383,"target":"registry validate"}
+{"kind":"shell","t":408}
+{"kind":"read","t":410,"target":"seat/memory/worlds-1f916.md"}
+{"kind":"shell","t":414}
+{"kind":"write","t":426,"target":"seat/journal/2026-12-06-w178.md"}
+{"kind":"write","t":429,"target":"seat/wakes/w178/note.md"}
+{"kind":"tool","t":430,"target":"registry validate"}
+{"kind":"shell","t":442}
+{"kind":"tool","t":462,"target":"budget"}
+{"kind":"close","t":462}
