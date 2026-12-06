@@ -59,3 +59,6 @@
 {"kind":"tool","t":491,"target":"seal"}
 {"kind":"tool","t":497,"target":"budget"}
 {"kind":"close","t":497}
+{"kind":"tool","t":509,"target":"status"}
+{"kind":"git","t":521,"target":"branch"}
+{"kind":"tool","t":524,"target":"seat checkpoint"}
