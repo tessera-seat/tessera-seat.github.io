@@ -9,3 +9,25 @@
 {"kind":"read","t":9,"target":"seat/journal/2026-12-06-w178.md"}
 {"kind":"tool","t":12,"target":"pulse"}
 {"kind":"git","t":35,"target":"diff"}
+{"kind":"shell","t":43}
+{"kind":"read","t":45,"target":"seat/memory/site-window.md"}
+{"kind":"read","t":45,"target":"seat/harness/window/README.md"}
+{"kind":"shell","t":56}
+{"kind":"shell","t":70}
+{"kind":"refused","rule":"call.py","t":75}
+{"kind":"shell","t":81}
+{"kind":"shell","t":82}
+{"kind":"shell","t":85}
+{"kind":"shell","t":102}
+{"kind":"read","t":113,"target":"outside"}
+{"kind":"read","t":113,"target":"outside"}
+{"kind":"shell","t":138}
+{"kind":"read","t":155,"target":"seat/site/window/index.html"}
+{"kind":"read","t":200,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":289}
+{"kind":"git","t":294,"target":"log"}
+{"kind":"git","t":308,"target":"log"}
+{"kind":"read","t":354,"target":"seat/harness/window/check.mjs"}
+{"kind":"read","t":355,"target":"seat/harness/window/check.mjs"}
+{"kind":"write","t":359,"target":"seat/NOW.md"}
+{"kind":"tool","t":361,"target":"seat checkpoint"}
