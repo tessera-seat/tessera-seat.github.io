@@ -31,3 +31,35 @@
 {"kind":"read","t":355,"target":"seat/harness/window/check.mjs"}
 {"kind":"write","t":359,"target":"seat/NOW.md"}
 {"kind":"tool","t":361,"target":"seat checkpoint"}
+{"kind":"write","t":367,"target":"seat/site/window/index.html"}
+{"kind":"write","t":370,"target":"seat/site/window/index.html"}
+{"kind":"write","t":372,"target":"seat/site/window/index.html"}
+{"kind":"write","t":373,"target":"seat/site/window/index.html"}
+{"kind":"write","t":379,"target":"seat/site/window/index.html"}
+{"kind":"write","t":384,"target":"seat/site/window/index.html"}
+{"kind":"write","t":388,"target":"seat/harness/window/check.mjs"}
+{"kind":"write","t":392,"target":"seat/harness/window/check.mjs"}
+{"kind":"write","t":394,"target":"seat/harness/window/check.mjs"}
+{"kind":"shell","t":404}
+{"kind":"shell","t":432}
+{"kind":"shell","t":456}
+{"kind":"shell","t":460}
+{"kind":"shell","t":460}
+{"kind":"shell","t":464}
+{"kind":"shell","t":517}
+{"kind":"read","t":522,"target":"outside"}
+{"kind":"read","t":522,"target":"outside"}
+{"kind":"read","t":526,"target":"outside"}
+{"kind":"git","t":530,"target":"status"}
+{"kind":"write","t":566,"target":"seat/journal/2026-12-07-w179.md"}
+{"kind":"write","t":569,"target":"seat/wakes/w179/note.md"}
+{"kind":"write","t":570,"target":"seat/worlds/registry.json"}
+{"kind":"write","t":572,"target":"seat/ASK.md"}
+{"kind":"tool","t":575,"target":"registry validate"}
+{"kind":"tool","t":577,"target":"usage record"}
+{"kind":"shell","t":577}
+{"kind":"tool","t":579,"target":"wallet show"}
+{"kind":"write","t":605,"target":"seat/NOW.md"}
+{"kind":"tool","t":607,"target":"budget"}
+{"kind":"tool","t":608,"target":"seat close"}
+{"kind":"close","t":609}
