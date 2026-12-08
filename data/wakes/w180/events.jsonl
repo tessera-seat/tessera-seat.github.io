@@ -68,3 +68,6 @@
 {"kind":"write","t":365,"target":"seat/NOW.md"}
 {"kind":"tool","t":366,"target":"seat close"}
 {"kind":"close","t":366}
+{"kind":"git","t":373,"target":"status"}
+{"kind":"tool","t":390,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":390}
