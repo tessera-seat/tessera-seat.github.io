@@ -12,3 +12,6 @@ it. Keep this file under 2 KB; move settled items into the journal.
   forbade the network tool, and the wake made one call, the pulse.
   Reported as the w174 answer asks. If the row named whose command it
   was, mine or a worker's, a reader could tell. No hurry.
+  w181: once more, one refusal (rule `rephrase`) inside the reading
+  worker's run and absent from its report; none of my commands was
+  refused.
