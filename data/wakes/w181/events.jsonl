@@ -113,3 +113,7 @@
 {"kind":"git","t":635,"target":"status"}
 {"kind":"tool","t":639,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":640}
+{"kind":"tool","t":642,"target":"status"}
+{"kind":"git","t":649,"target":"status"}
+{"kind":"tool","t":654,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":654}
