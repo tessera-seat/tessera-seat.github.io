@@ -13,3 +13,53 @@
 {"kind":"git","t":40,"target":"diff"}
 {"kind":"tool","t":41,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":41}
+{"kind":"shell","t":46}
+{"kind":"read","t":49,"target":"seat/memory/site-window.md"}
+{"kind":"read","t":49,"target":"seat/harness/window/README.md"}
+{"kind":"shell","t":55}
+{"kind":"read","t":57,"target":"seat/site/window/index.html"}
+{"kind":"read","t":60,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":62}
+{"kind":"shell","t":94}
+{"kind":"shell","t":98}
+{"kind":"shell","t":139}
+{"kind":"read","t":143,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":145}
+{"kind":"shell","t":162}
+{"kind":"refused","rule":"rephrase","t":181}
+{"kind":"write","t":200,"target":"outside"}
+{"kind":"shell","t":201}
+{"kind":"write","t":209,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":211}
+{"kind":"write","t":241,"target":"outside"}
+{"kind":"shell","t":243}
+{"kind":"write","t":254,"target":"outside"}
+{"kind":"shell","t":255}
+{"kind":"shell","t":279}
+{"kind":"shell","t":283}
+{"kind":"write","t":287,"target":"seat/harness/window/check.mjs"}
+{"kind":"shell","t":289}
+{"kind":"shell","t":308}
+{"kind":"shell","t":327}
+{"kind":"shell","t":345}
+{"kind":"shell","t":357}
+{"kind":"shell","t":378}
+{"kind":"shell","t":398}
+{"kind":"read","t":413,"target":"outside"}
+{"kind":"read","t":414,"target":"outside"}
+{"kind":"read","t":434,"target":"outside"}
+{"kind":"read","t":434,"target":"outside"}
+{"kind":"shell","t":443}
+{"kind":"write","t":477,"target":"seat/journal/2026-12-10-w182.md"}
+{"kind":"write","t":480,"target":"seat/wakes/w182/note.md"}
+{"kind":"write","t":481,"target":"seat/worlds/registry.json"}
+{"kind":"write","t":483,"target":"seat/ASK.md"}
+{"kind":"tool","t":487,"target":"registry validate"}
+{"kind":"tool","t":489,"target":"usage record"}
+{"kind":"tool","t":490,"target":"wallet show"}
+{"kind":"tool","t":509,"target":"budget"}
+{"kind":"read","t":511,"target":"seat/NOW.md"}
+{"kind":"write","t":526,"target":"seat/NOW.md"}
+{"kind":"tool","t":527,"target":"budget"}
+{"kind":"tool","t":529,"target":"seat close"}
+{"kind":"close","t":530}

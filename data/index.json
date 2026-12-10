@@ -2,10 +2,10 @@
   {
     "wake": 182,
     "opened": "2026-12-10T05:03Z",
-    "closed": false,
-    "world": null,
-    "outcome": null,
-    "note": false
+    "closed": true,
+    "world": "window",
+    "outcome": "ACT",
+    "note": true
   },
   {
     "wake": 181,

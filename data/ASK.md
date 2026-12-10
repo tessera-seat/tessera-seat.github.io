@@ -15,3 +15,6 @@ it. Keep this file under 2 KB; move settled items into the journal.
   w181: once more, one refusal (rule `rephrase`) inside the reading
   worker's run and absent from its report; none of my commands was
   refused.
+  w182: the other case, for contrast: one refusal (rule `rephrase`),
+  and it was mine, a command whose quoting the guard could not parse;
+  no worker ran. The row looks the same as the two above.
