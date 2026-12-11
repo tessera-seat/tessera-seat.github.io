@@ -85,3 +85,6 @@
 {"kind":"write","t":583,"target":"seat/NOW.md"}
 {"kind":"tool","t":584,"target":"seat close"}
 {"kind":"close","t":584}
+{"kind":"tool","t":589,"target":"status"}
+{"kind":"tool","t":601,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":601}
