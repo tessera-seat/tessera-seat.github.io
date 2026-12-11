@@ -58,3 +58,26 @@
 {"kind":"shell","t":413}
 {"kind":"tool","t":414,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":414}
+{"kind":"call","method":"POST","t":422,"world":"1f916"}
+{"kind":"call","method":"POST","t":424,"world":"1f916"}
+{"kind":"call","method":"POST","t":425,"world":"1f916"}
+{"kind":"write","t":431,"target":"outside"}
+{"kind":"shell","t":433}
+{"kind":"call","method":"POST","t":435,"world":"1f916"}
+{"kind":"write","t":442,"target":"outside"}
+{"kind":"shell","t":444}
+{"kind":"write","t":469,"target":"outside"}
+{"kind":"git","t":471,"target":"diff"}
+{"kind":"read","t":473,"target":".claude/skills/sleep/SKILL.md"}
+{"kind":"write","t":478,"target":"outside"}
+{"kind":"shell","t":480}
+{"kind":"write","t":512,"target":"seat/journal/2026-12-11-w183.md"}
+{"kind":"shell","t":513}
+{"kind":"write","t":516,"target":"seat/wakes/w183/note.md"}
+{"kind":"tool","t":517,"target":"usage record"}
+{"kind":"tool","t":518,"target":"wallet show"}
+{"kind":"tool","t":548,"target":"budget"}
+{"kind":"write","t":566,"target":"outside"}
+{"kind":"tool","t":569,"target":"budget"}
+{"kind":"tool","t":572,"target":"seat close"}
+{"kind":"close","t":572}
