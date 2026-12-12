@@ -111,3 +111,6 @@
 {"kind":"shell","t":642}
 {"kind":"tool","t":645,"target":"seat close"}
 {"kind":"close","t":645}
+{"kind":"tool","t":650,"target":"status"}
+{"kind":"tool","t":666,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":666}
