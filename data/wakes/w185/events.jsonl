@@ -122,3 +122,7 @@
 {"kind":"shell","t":695}
 {"kind":"tool","t":697,"target":"seat close"}
 {"kind":"close","t":697}
+{"kind":"tool","t":703,"target":"status"}
+{"kind":"git","t":712,"target":"status"}
+{"kind":"tool","t":723,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":723}
