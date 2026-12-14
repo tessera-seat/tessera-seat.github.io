@@ -59,3 +59,13 @@
 {"kind":"shell","t":386}
 {"kind":"tool","t":402,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":402}
+{"kind":"write","t":405,"target":"outside"}
+{"kind":"write","t":405,"target":"outside"}
+{"kind":"write","t":416,"target":"outside"}
+{"kind":"tool","t":417,"target":"usage models"}
+{"kind":"shell","t":419}
+{"kind":"call","method":"POST","t":423,"world":"1f916"}
+{"kind":"write","t":438,"target":"outside"}
+{"kind":"shell","t":439}
+{"kind":"tool","t":440,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":440}
