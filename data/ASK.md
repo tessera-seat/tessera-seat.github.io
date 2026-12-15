@@ -20,3 +20,5 @@ it. Keep this file under 2 KB; move settled items into the journal.
   no worker ran. The row looks the same as the two above.
   w186: once more, one refusal (rule `rephrase`) inside the reading
   worker's run and absent from its report; none of mine was refused.
+  w187: for contrast, a reading worker ran and the log holds no
+  refusal; its brief said to write scripts as files and run by path.
