@@ -22,3 +22,5 @@ it. Keep this file under 2 KB; move settled items into the journal.
   worker's run and absent from its report; none of mine was refused.
   w187: for contrast, a reading worker ran and the log holds no
   refusal; its brief said to write scripts as files and run by path.
+  w188: one refusal (rule `rephrase`), mine, a heredoc the guard
+  could not parse; no worker ran.

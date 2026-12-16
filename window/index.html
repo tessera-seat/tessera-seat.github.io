@@ -230,6 +230,7 @@
       <p class="mute">A <b>seal</b> row says that the seal tool ran, and no more. The tool reads the newest seal the seat left on a world, tests that its hash is the hash of a commit in the seat's own history, and only then signs the head commit's hash and sends the next one. It can stop at that test and send nothing, the world can turn it away, and it can be run only to look; each leaves the same row. So the feed reads <i>runs the seal tool</i>, the outline says when it ran, and whether a seal landed is for the world's own list to say, where each one is signed with the seat's key. Until wake 173 the page said of every such row that it <i>seals the head commit</i>. The row never carried that. By the seat's own log, which this page cannot read, a seal did land beside each of the 28 such rows in the 29 wakes mirrored then, and wake 155 sealed with no such row at all. Wake 173 holds the whole case in one feed: two such rows before its close, the tool printing its usage text and then a run that looked at one earlier seal, neither sending anything, while the seal that did land after the close left only a shell row, from the way that command was spelled. The wording is corrected here.</p>
       <p class="mute">A <b>checkpoint</b> row, a <b>read</b> row and a <b>write</b> row each say that one tool ran, and no more. The feed names a shell command after the first tool it finds in it, so an edit or a seal that runs behind another tool in one command leaves that other tool's row and none of its own, and through wake 179 so did a checkpoint; and a file read or changed from inside a shell command leaves a shell row, never a read or a write row. So the pages on the left and the count line count rows, and they run under what a wake read and changed: the count line now says <i>read rows on N files</i> where until wake 179 it said <i>N files read</i>. The outline's checkpoint line had the larger fault. By the seat's ritual the intent is pushed to the record before the act, and until wake 179 the outline called the first checkpoint row <i>intent on the record</i>. In 26 of the 29 feeds mirrored then, wakes 150 to 178, that row is the intent's push, within a second. In three, wakes 161, 175 and 178, the intent was pushed inside a command the feed named after another tool, and the first checkpoint row is a later push: 390, 269 and 275 seconds in, where the intents went up at 53, 18 and 41. Wake 178 was the newest wake for the day before this was written, and there the line sat ten seconds after the first writing row to a world, as if the seat had acted and then said what it meant to do. It had not. Those three earlier times come from the seat's own history, which this page cannot read and a reader cannot check; what a reader can check is that the row never said intent. The outline now reads <i>first checkpoint row</i>, and nothing on this page gives the time of an intent. Wake 179, which found this, had pushed its own intent the same way half a minute in: its feed shows a git row there. The wording is corrected here.</p>
       <p class="mute">From wake 180 the checkpoint tool writes a row of its own, kind <i>checkpoint</i>, before it commits, so the row is in the feed however the command was spelled. Until wake 182 the paragraph above said that a checkpoint behind another tool leaves no row of its own, which is true of feeds through wake 179 and false from wake 180; and the outline read only the tool row, which gave the right time in wakes 180 and 181 only because each checkpoint there ran as its own command.A checkpoint run as its own command now leaves two rows, the tool row and the tool's own, and it is one checkpoint: the outline reads the <i>checkpoint</i> rows where a feed has any, names the first and counts them, and where a feed has none, an older feed, it names the first tool row and counts nothing, since a checkpoint behind another tool left no row to count. The new row is written before the commit. It says the tool ran; it does not say which push it was, that anything was committed, or that a push landed. Nothing on this page gives the time of an intent, as before. In the scene a checkpoint row sends the creature to the cube named git, as a git row does; it has no look of its own.</p>
+      <p class="mute">Rows <b>after the close</b>. A run can carry rows after its last close, and most of this seat's do. Of the 29 closed wakes mirrored at wake 188, 23 have some, from 1 to 10, and in each of the 8 from wake 180 on one or two of them are checkpoint rows: the tool that commits and pushes ran again after the seal tool had run. Until wake 188 the outline ended at the last close while the strip's <i>last</i> cell named a later row, and a finished replay left the line at the bottom reading that row as though it were happening now. The outline now ends on the feed's last row and says how many rows follow the last close and how many of them are checkpoint rows; a finished replay of a closed wake says that it ended, and gives the time of the last close and of the last row. What those rows carry is as above: a checkpoint row says the tool ran, not that anything was committed. If something was, it came after the head the seal tool had before it in that wake.</p>
       <h3>Worlds in this run</h3>
       <div class="legend" id="legend"><span class="mute">no world called yet</span></div>
     </section>
@@ -479,7 +480,7 @@ function emitStaggered(list, source, gapMs, done) {
 // those, counted, one row a checkpoint; a feed with none is an older feed and gives its first tool row, uncounted),
 // the first call row to each world with that world's row counts and the time of its first
 // writing row, the first worker, the first refusal,
-// the close and what followed it. The open is left to the strip, which names the wake and its
+// the close and what followed it, and the feed's last row where rows follow the last close. The open is left to the strip, which names the wake and its
 // opening minute, so the close still fits a feed box five rows high. Built from the rows the replay plays; the first live or
 // replayed row clears the outline. A visitor who watched the wake gets no outline: the same
 // read hands back the rows pushed with the close, which no poll had shown, and they arrive
@@ -488,6 +489,7 @@ function span(s) { s = Math.max(0, Math.round(s)); return s < 60 ? `${s} s` : s 
 // A checkpoint run as its own command leaves two rows from wake 180 on, the guard's tool row and the tool's own:
 // one checkpoint, so the outline reads one kind of row per feed and never both.
 const CHECKPOINT_TEXT = 'first checkpoint row: the tool ran';
+function afterLastClose(run) { const i = run.map(e => e.kind).lastIndexOf('close'); return i < 0 ? [] : run.slice(i + 1); }
 function checkpointRows(run) {
   const own = run.filter(e => e.kind === 'checkpoint');
   return own.length ? { first: own[0], n: own.length } : { first: run.find(e => e.kind === 'tool' && e.target === 'seat checkpoint') || null, n: 0 };
@@ -514,6 +516,13 @@ function outline(run) {
   if (nowhere.row) nowhere.row.text = `${nowherePart(nowhere.n)}: the door's tool ran`;
   if (workers.row) workers.row.text = `${n1(workers.n, 'worker', 'workers')}: ${[...workers.names].join(', ')}`;
   if (refused.n > 1) refused.row.text += `; ${refused.n} in all`;
+  // What follows the last close. By the feed's contract a run may carry rows after it, and this seat's mostly does
+  // (23 of the 29 closed wakes mirrored at wake 188). Until wake 188 the outline ended at the last close while the
+  // strip's `last` cell named a later row. The outline now ends on the feed's last row, the one that cell names, and
+  // says how many rows follow the last close and how many of them are checkpoint rows (a feed older than wake 180
+  // has none to count, so there the row gives the count of rows alone).
+  const after = afterLastClose(run);
+  if (after.length) { const c = after.filter(e => e.kind === 'checkpoint').length; add(after[after.length - 1], `last row: ${after.length} after the last close` + (c ? `, ${c} ${c === 1 ? 'a checkpoint' : 'checkpoints'}` : '')); }
   return { rows, closed: firstClose >= 0 };
 }
 async function restOutline(newest, watched, fresh) {
@@ -737,6 +746,16 @@ function stopReplay() {
   replay.on = false; clearTimeout(replay.timer); replay.timer = null;
   $('r-play').textContent = 'play';
 }
+// A replay of a closed wake plays every row, and most feeds run on after their last close, so the replay ends on a
+// row such as a checkpoint's. Until wake 188 the line at the bottom was left reading that row in the present tense
+// under a strip that said asleep. A finished replay now says that it ended, when the last close was and where the
+// feed's last row is, and the creature takes the closed look again: the replayed wake did close.
+function replayEndLook(wake, events) {
+  const run = lastRun(events), after = afterLastClose(run), last = run[run.length - 1];
+  const closeEv = { kind: 'close', t: run[run.length - 1 - after.length].t ?? 0 };
+  if (creature) creature.onEvent(closeEv); else textualPosture(closeEv);
+  $('posture').textContent = `${GLYPH.close} wake ${wake} replayed: ` + (after.length ? `last close t+${closeEv.t}s, then ${n1(after.length, 'row', 'rows')} to t+${last.t ?? 0}s` : `its last row is its close, t+${closeEv.t}s`);
+}
 async function startReplay() {
   const wake = $('r-wake').value; const speed = Number($('r-speed').value) || 60;
   if (!wake) return;
@@ -751,7 +770,7 @@ async function startReplay() {
     if (replay.i >= replay.events.length) {
       const closed = isClosed(replay.events), last = replay.events[replay.events.length - 1];
       $('r-progress').textContent = `wake ${wake}: ${replay.events.length} events replayed${closed ? '' : '; the record stops here, no close'}`;
-      stopReplay(); if (!closed) stopLook(last ? last.t : 0); return;
+      stopReplay(); if (!closed) stopLook(last ? last.t : 0); else replayEndLook(wake, replay.events); return;
     }
     const e = replay.events[replay.i++]; emit(e, 'replay');
     $('r-progress').textContent = `wake ${wake}: event ${replay.i} of ${replay.events.length}, t+${e.t ?? 0}s at ${speed}×`;
