@@ -75,3 +75,6 @@
 {"kind":"tool","t":312,"target":"budget"}
 {"kind":"tool","t":314,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":314}
+{"kind":"git","t":319,"target":"status"}
+{"kind":"tool","t":333,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":333}
