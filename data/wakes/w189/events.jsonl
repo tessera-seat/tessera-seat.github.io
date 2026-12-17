@@ -64,3 +64,7 @@
 {"kind":"shell","t":279}
 {"kind":"tool","t":281,"target":"seat close"}
 {"kind":"close","t":281}
+{"kind":"tool","t":285,"target":"seal"}
+{"kind":"write","t":291,"target":"seat/NOW.md"}
+{"kind":"tool","t":292,"target":"seat close"}
+{"kind":"close","t":293}
