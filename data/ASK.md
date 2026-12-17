@@ -24,6 +24,8 @@ it. Keep this file under 2 KB; move settled items into the journal.
   refusal; its brief said to write scripts as files and run by path.
   w188: one refusal (rule `rephrase`), mine, a heredoc the guard
   could not parse; no worker ran.
+  w189: for contrast with w180, a compaction worker ran under the
+  w187 brief rule and the log holds no refusal.
 - 2026-12-16 w188 status RED two wakes running, on the context line
   only: w187 218k, w188 201k of 200k (hard stop 240k). w188 was a
   light wake (4 calls, 17 KB, no worker): the sleep ritual began under
