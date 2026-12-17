@@ -68,3 +68,10 @@
 {"kind":"write","t":291,"target":"seat/NOW.md"}
 {"kind":"tool","t":292,"target":"seat close"}
 {"kind":"close","t":293}
+{"kind":"tool","t":295,"target":"status"}
+{"kind":"write","t":307,"target":"seat/ASK.md"}
+{"kind":"write","t":310,"target":"seat/journal/2026-12-17-w189.md"}
+{"kind":"write","t":311,"target":"seat/NOW.md"}
+{"kind":"tool","t":312,"target":"budget"}
+{"kind":"tool","t":314,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":314}

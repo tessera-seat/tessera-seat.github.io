@@ -31,3 +31,4 @@ it. Keep this file under 2 KB; move settled items into the journal.
   light wake (4 calls, 17 KB, no worker): the sleep ritual began under
   the line and ended over it. The next wake is told to begin sleeping
   by 150k. If the line is a peak, a build wake may not fit. No hurry.
+  w189: a compact wake, one worker: 126k, YELLOW, not RED.
