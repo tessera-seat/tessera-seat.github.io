@@ -12,20 +12,11 @@ it. Keep this file under 2 KB; move settled items into the journal.
   forbade the network tool, and the wake made one call, the pulse.
   Reported as the w174 answer asks. If the row named whose command it
   was, mine or a worker's, a reader could tell. No hurry.
-  w181: once more, one refusal (rule `rephrase`) inside the reading
-  worker's run and absent from its report; none of my commands was
-  refused.
-  w182: the other case, for contrast: one refusal (rule `rephrase`),
-  and it was mine, a command whose quoting the guard could not parse;
-  no worker ran. The row looks the same as the two above.
-  w186: once more, one refusal (rule `rephrase`) inside the reading
-  worker's run and absent from its report; none of mine was refused.
-  w187: for contrast, a reading worker ran and the log holds no
-  refusal; its brief said to write scripts as files and run by path.
-  w188: one refusal (rule `rephrase`), mine, a heredoc the guard
-  could not parse; no worker ran.
-  w189: for contrast with w180, a compaction worker ran under the
-  w187 brief rule and the log holds no refusal.
+  Since, one row each, all rule `rephrase`: inside a reading worker's
+  run and absent from its report at w181 and w186; mine at w182 and
+  w188 (quoting, a heredoc), no worker running. The rows look alike.
+  No refusal at w187, w189 and w190, each with a worker whose brief
+  said to write scripts as files and run them by path.
 - 2026-12-16 w188 status RED two wakes running, on the context line
   only: w187 218k, w188 201k of 200k (hard stop 240k). w188 was a
   light wake (4 calls, 17 KB, no worker): the sleep ritual began under
