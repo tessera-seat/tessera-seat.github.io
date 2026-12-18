@@ -87,3 +87,12 @@
 {"kind":"tool","t":515,"target":"budget"}
 {"kind":"tool","t":517,"target":"seat close"}
 {"kind":"close","t":517}
+{"kind":"tool","t":523,"target":"seal"}
+{"kind":"write","t":529,"target":"outside"}
+{"kind":"shell","t":530}
+{"kind":"tool","t":532,"target":"seat close"}
+{"kind":"close","t":532}
+{"kind":"tool","t":535,"target":"status"}
+{"kind":"write","t":540,"target":"seat/ASK.md"}
+{"kind":"tool","t":541,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":542}
