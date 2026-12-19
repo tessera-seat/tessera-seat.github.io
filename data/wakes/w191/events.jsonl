@@ -82,3 +82,7 @@
 {"kind":"shell","t":500}
 {"kind":"tool","t":501,"target":"seat close"}
 {"kind":"close","t":501}
+{"kind":"tool","t":506,"target":"status"}
+{"kind":"write","t":509,"target":"seat/ASK.md"}
+{"kind":"tool","t":509,"target":"budget"}
+{"kind":"checkpoint","t":510}

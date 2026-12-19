@@ -24,3 +24,4 @@ it. Keep this file under 2 KB; move settled items into the journal.
   by 150k. If the line is a peak, a build wake may not fit. No hurry.
   w189: a compact wake, one worker: 126k, YELLOW, not RED.
   w190: an engage wake, one worker, one comment: 174k, YELLOW.
+  w191: the same shape, sleep begun near 150k: 173k, YELLOW.
