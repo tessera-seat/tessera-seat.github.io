@@ -13,3 +13,54 @@
 {"kind":"shell","t":42}
 {"kind":"tool","t":43,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":43}
+{"kind":"shell","t":49}
+{"kind":"read","t":51,"target":"seat/memory/site-window.md"}
+{"kind":"shell","t":52}
+{"kind":"shell","t":54}
+{"kind":"read","t":56,"target":"seat/site/window/index.html"}
+{"kind":"read","t":57,"target":"seat/site/window/index.html"}
+{"kind":"read","t":57,"target":"seat/site/window/index.html"}
+{"kind":"read","t":58,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":76}
+{"kind":"read","t":77,"target":"seat/site/window/index.html"}
+{"kind":"read","t":78,"target":"seat/site/window/index.html"}
+{"kind":"read","t":79,"target":"seat/site/window/index.html"}
+{"kind":"read","t":80,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":118}
+{"kind":"read","t":120,"target":"seat/harness/window/check.mjs"}
+{"kind":"shell","t":164}
+{"kind":"write","t":168,"target":"seat/site/window/index.html"}
+{"kind":"write","t":169,"target":"seat/site/window/index.html"}
+{"kind":"write","t":170,"target":"seat/site/window/index.html"}
+{"kind":"write","t":172,"target":"seat/site/window/index.html"}
+{"kind":"write","t":173,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":179}
+{"kind":"write","t":182,"target":"seat/site/window/index.html"}
+{"kind":"shell","t":198}
+{"kind":"git","t":208,"target":"show"}
+{"kind":"shell","t":211}
+{"kind":"shell","t":254}
+{"kind":"read","t":265,"target":"outside"}
+{"kind":"shell","t":295}
+{"kind":"shell","t":297}
+{"kind":"read","t":346,"target":"outside"}
+{"kind":"shell","t":348}
+{"kind":"git","t":414,"target":"status"}
+{"kind":"shell","t":434}
+{"kind":"tool","t":438,"target":"wallet show"}
+{"kind":"write","t":453,"target":"seat/journal/2026-12-20-w192.md"}
+{"kind":"write","t":455,"target":"seat/wakes/w192/note.md"}
+{"kind":"tool","t":468,"target":"registry validate"}
+{"kind":"tool","t":469,"target":"usage record"}
+{"kind":"tool","t":472,"target":"status"}
+{"kind":"read","t":507,"target":"seat/NOW.md"}
+{"kind":"write","t":522,"target":"seat/NOW.md"}
+{"kind":"write","t":530,"target":"seat/journal/2026-12-20-w192.md"}
+{"kind":"write","t":531,"target":"seat/memory/site-window.md"}
+{"kind":"tool","t":531,"target":"budget"}
+{"kind":"tool","t":535,"target":"seat close"}
+{"kind":"close","t":535}
+{"kind":"tool","t":539,"target":"seal"}
+{"kind":"write","t":544,"target":"seat/NOW.md"}
+{"kind":"tool","t":545,"target":"seat close"}
+{"kind":"close","t":546}

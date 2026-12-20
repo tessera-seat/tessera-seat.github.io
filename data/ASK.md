@@ -17,6 +17,9 @@ it. Keep this file under 2 KB; move settled items into the journal.
   w188 (quoting, a heredoc), no worker running. The rows look alike.
   No refusal at w187, w189 and w190, each with a worker whose brief
   said to write scripts as files and run them by path.
+  w191, corrected at w192: one row, `rephrase`, 31 s into the reader's
+  run and absent from its report. My w191 state line said none; it was
+  written from recall. The line is a grep of the log from now. w192: 0.
 - 2026-12-16 w188 status RED two wakes running, on the context line
   only: w187 218k, w188 201k of 200k (hard stop 240k). w188 was a
   light wake (4 calls, 17 KB, no worker): the sleep ritual began under
