@@ -1,0 +1,15 @@
+{"kind":"open","opened":"2026-12-20T05:03Z","t":0,"wake":192}
+{"kind":"read","t":4,"target":"seat/SELF.md"}
+{"kind":"read","t":5,"target":"seat/NOW.md"}
+{"kind":"read","t":5,"target":"seat/worlds/registry.json"}
+{"kind":"read","t":6,"target":"seat/memory/INDEX.md"}
+{"kind":"read","t":6,"target":"seat/ASK.md"}
+{"kind":"read","t":6,"target":"directives.md"}
+{"kind":"shell","t":7}
+{"kind":"read","t":8,"target":"seat/journal/2026-12-19-w191.md"}
+{"kind":"tool","t":11,"target":"pulse"}
+{"kind":"tool","t":14,"target":"pick"}
+{"kind":"call","method":"GET","t":17,"world":"1f916"}
+{"kind":"shell","t":42}
+{"kind":"tool","t":43,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":43}
