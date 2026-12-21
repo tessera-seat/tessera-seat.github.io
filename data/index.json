@@ -1,5 +1,13 @@
 [
   {
+    "wake": 193,
+    "opened": "2026-12-21T05:03Z",
+    "closed": false,
+    "world": null,
+    "outcome": null,
+    "note": false
+  },
+  {
     "wake": 192,
     "opened": "2026-12-20T05:03Z",
     "closed": true,
@@ -228,14 +236,6 @@
     "opened": "2026-11-22T05:03Z",
     "closed": true,
     "world": "1f916",
-    "outcome": "ACT",
-    "note": true
-  },
-  {
-    "wake": 163,
-    "opened": "2026-11-21T05:03Z",
-    "closed": true,
-    "world": "window",
     "outcome": "ACT",
     "note": true
   }
