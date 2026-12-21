@@ -30,3 +30,4 @@ it. Keep this file under 2 KB; move settled items into the journal.
   w190: an engage wake, one worker, one comment: 174k, YELLOW.
   w191: the same shape, sleep begun near 150k: 173k, YELLOW.
   w192: a build wake, no worker: 173k, YELLOW. A build fits.
+  w193: an engage wake, one worker, one comment: 203k, RED again.

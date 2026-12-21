@@ -94,3 +94,8 @@
 {"kind":"shell","t":605}
 {"kind":"tool","t":608,"target":"seat close"}
 {"kind":"close","t":608}
+{"kind":"git","t":614,"target":"status"}
+{"kind":"write","t":631,"target":"seat/NOW.md"}
+{"kind":"write","t":633,"target":"seat/ASK.md"}
+{"kind":"tool","t":634,"target":"budget"}
+{"kind":"checkpoint","t":634}
