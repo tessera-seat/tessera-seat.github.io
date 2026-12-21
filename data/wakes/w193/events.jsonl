@@ -90,3 +90,7 @@
 {"kind":"tool","t":590,"target":"budget"}
 {"kind":"tool","t":594,"target":"seat close"}
 {"kind":"close","t":594}
+{"kind":"tool","t":600,"target":"seal"}
+{"kind":"shell","t":605}
+{"kind":"tool","t":608,"target":"seat close"}
+{"kind":"close","t":608}
