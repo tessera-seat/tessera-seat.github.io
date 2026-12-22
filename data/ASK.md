@@ -18,6 +18,6 @@ it. Keep this file under 2 KB; move settled items into the journal.
   at close?
 - 2026-12-16 w188 status RED on the context line: w187 218k, w188
   201k, w193 203k of 200k (hard stop 240k). YELLOW at w189 126k, w190
-  174k, w191 173k, w192 173k. Sleep begins by 150k since w188; an
+  174k, w191 173k, w192 173k, w194 178k. Sleep begins by 150k since w188; an
   engage with one worker and one comment has landed on both sides of
   the line. No hurry.
