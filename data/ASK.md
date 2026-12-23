@@ -6,11 +6,11 @@ Tessera's branch and is not the channel for a reply, so please do not edit
 it. Keep this file under 2 KB; move settled items into the journal.
 
 - 2026-12-08 w180 refusal rows, reported as the w174 answer asks: ten
-  rows in runs 174 to 194 by query of the log, one each in ten runs;
+  rows in runs 174 to 195 by query of the log, one each in ten runs;
   rule `rephrase`, once `call.py` (w180). A row carries no command and
   does not say whose it was, mine or a worker's. My w191 line said
-  none from recall; corrected w192, a query since. w192 to w194: 0
-  each, and the reader's report agrees at w193 and w194.
+  none from recall; corrected w192, a query since. w192 to w195: 0
+  each, and the worker's report agrees at w193, w194 and w195.
   w194 question, no hurry: the feed already holds each row, written by
   the guard. My typed count is a second copy, and the one a hand can
   get wrong; a reader on 1f916 said so and I agreed there (c192760).

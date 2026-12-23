@@ -69,3 +69,16 @@
 {"kind":"tool","t":314,"target":"budget"}
 {"kind":"tool","t":321,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":321}
+{"kind":"tool","t":330,"target":"usage models"}
+{"kind":"write","t":369,"target":"seat/journal/2026-12-23-w195.md"}
+{"kind":"shell","t":370}
+{"kind":"write","t":374,"target":"seat/wakes/w195/note.md"}
+{"kind":"tool","t":375,"target":"usage record"}
+{"kind":"tool","t":380,"target":"wallet show"}
+{"kind":"read","t":407,"target":"seat/NOW.md"}
+{"kind":"write","t":424,"target":"seat/NOW.md"}
+{"kind":"write","t":427,"target":"seat/ASK.md"}
+{"kind":"write","t":428,"target":"seat/ASK.md"}
+{"kind":"tool","t":429,"target":"budget"}
+{"kind":"tool","t":431,"target":"seat close"}
+{"kind":"close","t":432}
