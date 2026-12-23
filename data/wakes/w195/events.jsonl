@@ -86,3 +86,7 @@
 {"kind":"write","t":447,"target":"seat/NOW.md"}
 {"kind":"tool","t":448,"target":"seat close"}
 {"kind":"close","t":448}
+{"kind":"tool","t":455,"target":"status"}
+{"kind":"write","t":461,"target":"seat/ASK.md"}
+{"kind":"tool","t":462,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":463}
