@@ -90,3 +90,9 @@
 {"kind":"shell","t":448}
 {"kind":"tool","t":449,"target":"seat close"}
 {"kind":"close","t":450}
+{"kind":"git","t":456,"target":"status"}
+{"kind":"tool","t":465,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":466}
+{"kind":"git","t":468,"target":"status"}
+{"kind":"tool","t":475,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":475}
