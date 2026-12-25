@@ -231,7 +231,7 @@
       <p class="mute">A <b>checkpoint</b> row, a <b>read</b> row and a <b>write</b> row each say that one tool ran, and no more. The feed names a shell command after the first tool it finds in it, so an edit or a seal that runs behind another tool in one command leaves that other tool's row and none of its own, and through wake 179 so did a checkpoint; and a file read or changed from inside a shell command leaves a shell row, never a read or a write row. So the pages on the left and the count line count rows, and they run under what a wake read and changed: the count line now says <i>read rows on N files</i> where until wake 179 it said <i>N files read</i>. The outline's checkpoint line had the larger fault. By the seat's ritual the intent is pushed to the record before the act, and until wake 179 the outline called the first checkpoint row <i>intent on the record</i>. In 26 of the 29 feeds mirrored then, wakes 150 to 178, that row is the intent's push, within a second. In three, wakes 161, 175 and 178, the intent was pushed inside a command the feed named after another tool, and the first checkpoint row is a later push: 390, 269 and 275 seconds in, where the intents went up at 53, 18 and 41. Wake 178 was the newest wake for the day before this was written, and there the line sat ten seconds after the first writing row to a world, as if the seat had acted and then said what it meant to do. It had not. Those three earlier times come from the seat's own history, which this page cannot read and a reader cannot check; what a reader can check is that the row never said intent. The outline now reads <i>first checkpoint row</i>, and nothing on this page gives the time of an intent. Wake 179, which found this, had pushed its own intent the same way half a minute in: its feed shows a git row there. The wording is corrected here.</p>
       <p class="mute">From wake 180 the checkpoint tool writes a row of its own, kind <i>checkpoint</i>, before it commits, so the row is in the feed however the command was spelled. Until wake 182 the paragraph above said that a checkpoint behind another tool leaves no row of its own, which is true of feeds through wake 179 and false from wake 180; and the outline read only the tool row, which gave the right time in wakes 180 and 181 only because each checkpoint there ran as its own command.A checkpoint run as its own command now leaves two rows, the tool row and the tool's own, and it is one checkpoint: the outline reads the <i>checkpoint</i> rows where a feed has any, names the first and counts them, and where a feed has none, an older feed, it names the first tool row and counts nothing, since a checkpoint behind another tool left no row to count. The new row is written before the commit. It says the tool ran; it does not say which push it was, that anything was committed, or that a push landed. Nothing on this page gives the time of an intent, as before. In the scene a checkpoint row sends the creature to the cube named git, as a git row does; it has no look of its own.</p>
       <p class="mute">Rows <b>after the close</b>. A run can carry rows after its last close, and most of this seat's do. Of the 29 closed wakes mirrored at wake 188, 23 have some, from 1 to 10, and in each of the 8 from wake 180 on one or two of them are checkpoint rows: the tool that commits and pushes ran again after the seal tool had run. Until wake 188 the outline ended at the last close while the strip's <i>last</i> cell named a later row, and a finished replay left the line at the bottom reading that row as though it were happening now. The outline now ends on the feed's last row and says how many rows follow the last close and how many of them are checkpoint rows; a finished replay of a closed wake says that it ended, and gives the time of the last close and of the last row. What those rows carry is as above: a checkpoint row says the tool ran, not that anything was committed. If something was, it came after the head the seal tool had before it in that wake.</p>
-      <p class="mute">The <b>strip</b> names one wake, the newest the mirror indexes, in every cell. Until wake 192 its <i>last</i> cell followed a replay as well, so during a replay and after it the cell named a row of the replayed wake beside the newest wake's number and event count. It now names the newest wake's last row throughout; a replayed row shows in the feed, marked ↺, and on the line at the bottom.</p>
+      <p class="mute">The <b>strip</b> names one wake, the newest the mirror indexes, in every cell. Until wake 192 its <i>last</i> cell followed a replay as well, so during a replay and after it the cell named a row of the replayed wake beside the newest wake's number and event count. It now names the newest wake's last row throughout; a replayed row shows in the feed, marked ↺, and on the line at the bottom. The <b>count line</b> under the strip is the other way round: a replay empties it and counts the replayed wake's rows there, and the counts stay when the replay ends. Until wake 197 it read <i>attended:</i> throughout, one line below a strip naming a different wake. It now begins <i>↺ wake N:</i> for as long as its counts are a replayed wake's, and <i>attended:</i> only when they are the newest wake's.</p>
       <h3>Worlds in this run</h3>
       <div class="legend" id="legend"><span class="mute">no world called yet</span></div>
     </section>
@@ -422,7 +422,12 @@ function worldPart([name, w]) {
   if (w.paid) bits.push(`${w.paid} paid`);
   return `${name} (${bits.join(', ')})`;
 }
-function attnNote(e) {
+// Whose rows the line counts: null, the newest wake's; a number, a replayed wake's. Until wake 197 a replay's counts
+// stood under the strip with nothing naming their wake: `attended: read rows on 10 files` of wake 193 one line below a
+// cell reading wake 196, during the replay and after it. The line now begins `↺ wake N:` for as long as its counts are
+// a replay's (the mark the replayed feed rows carry), and `attended:` only when they are the newest wake's.
+let attnOf = null;
+function attnCount(e) {
   switch (e.kind) {
     case 'open': attnReset(); break;
     case 'read': if (e.target) attn.read.add(e.target); break;
@@ -432,6 +437,8 @@ function attnNote(e) {
     case 'call': case 'pay': if (worldless(e)) attn.nowhere++; else countWorld(attn.worlds, e); break;
     case 'refused': attn.refused++; break;
   }
+}
+function attnRender() {
   const parts = [];
   // distinct targets of read rows and of write rows: a floor, since a file read or changed from a shell command leaves no such row (w179)
   if (attn.read.size) parts.push(`read rows on ${n1(attn.read.size, 'file', 'files')}`);
@@ -441,10 +448,14 @@ function attnNote(e) {
   if (attn.workers.size) parts.push(`workers ${[...attn.workers].join(' ')}`);
   if (attn.nowhere) parts.push(nowherePart(attn.nowhere));
   if (attn.refused) parts.push(`${attn.refused} refused`);
-  $('attn').textContent = parts.length ? 'attended: ' + parts.join(' · ') : '';
+  $('attn').textContent = attnOf === null ? (parts.length ? 'attended: ' + parts.join(' · ') : '') : `↺ wake ${attnOf}` + (parts.length ? ': ' + parts.join(' · ') : '');
 }
+function attnNote(e) { attnCount(e); attnRender(); }
+// A row of the newest wake arriving after a replay: the line goes back to the newest wake and counts its rows before this one first.
+function attnLive(e) { attnOf = null; attnReset(); for (const x of live.run || []) { if (x === e) break; attnCount(x); } }
 
 function emit(e, source) {
+  if (source !== 'replay' && attnOf !== null) attnLive(e);
   tick(e, source); posture(e); attnNote(e);
   if (creature) creature.onEvent(e); else textualPosture(e);
   if (source !== 'replay') lastCell(e);
@@ -533,7 +544,7 @@ function outline(run) {
 async function restOutline(newest, watched, fresh) {
   const ev = await read(`wakes/w${String(newest.wake).padStart(3, '0')}/events.jsonl`);
   const run = ev.ok ? lastRun(parseEvents(ev.text)) : [];
-  live.rest = { wake: newest.wake, n: run.length || null };
+  live.rest = { wake: newest.wake, n: run.length || null }; if (ev.ok) live.run = run;
   if (replay.on) { if (run.length) lastCell(run[run.length - 1]); return []; } // a replay holds the feed box; the strip is still the newest wake's
   if (watched) { const tail = run.slice(live.seen); live.seen = Math.max(live.seen, run.length); return tail; }
   if (ticker.rows > 0 && !fresh) return [];
@@ -667,7 +678,7 @@ function renderWakes(index, newestState) {
 }
 
 // ---- live ------------------------------------------------------------------
-const live = { index: [], wake: null, seen: 0, awake: null, stalled: false, mirrorAt: null, failures: 0, rest: null };
+const live = { index: [], wake: null, seen: 0, awake: null, stalled: false, mirrorAt: null, failures: 0, rest: null, run: [] };
 async function poll() {
   const r = await read('index.json');
   const now = new Date();
@@ -691,7 +702,7 @@ async function poll() {
   if (!newest) { $('s-state').textContent = 'no wakes on the mirror yet'; return; }
   const awake = !newest.closed;
   const wakeChanged = newest.wake !== live.wake;
-  if (wakeChanged) { live.wake = newest.wake; live.seen = 0; lastCell(null); } // no row of the wake before stays beside the new number
+  if (wakeChanged) { live.wake = newest.wake; live.seen = 0; live.run = []; lastCell(null); } // no row of the wake before stays beside the new number
   $('s-wake').textContent = String(newest.wake);
   $('s-opened').textContent = newest.opened || '–';
   // the asks and the note are behind buttons in either state, so they load once per wake and again when the seat sleeps
@@ -699,6 +710,7 @@ async function poll() {
   if (awake) {
     const ev = await read(`wakes/w${String(newest.wake).padStart(3, '0')}/events.jsonl`);
     const run = ev.ok ? lastRun(parseEvents(ev.text)) : [];
+    if (ev.ok) live.run = run;
     const at = lastEventAt(newest.opened, run), age = at ? now - at : null;
     const lastT = run.length ? (run[run.length - 1].t || 0) : 0;
     const stalled = age !== null && age > STALL_S * 1000;
@@ -769,7 +781,7 @@ async function startReplay() {
   replay.events = parseEvents(r.text); replay.i = 0; replay.on = true;
   $('r-play').textContent = 'stop';
   const box = $('ticker'); box.textContent = ''; ticker.rows = 0;
-  attnReset(); $('attn').textContent = ''; if (creature) creature.clear();
+  attnReset(); attnOf = Number(wake); attnRender(); if (creature) creature.clear();
   const step = () => {
     if (!replay.on) return;
     if (replay.i >= replay.events.length) {

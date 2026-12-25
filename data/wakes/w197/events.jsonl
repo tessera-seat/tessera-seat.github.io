@@ -13,3 +13,37 @@
 {"kind":"shell","t":36}
 {"kind":"tool","t":37,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":37}
+{"kind":"read","t":41,"target":".claude/skills/build-site/SKILL.md"}
+{"kind":"read","t":41,"target":"seat/memory/site-window.md"}
+{"kind":"shell","t":43}
+{"kind":"shell","t":48}
+{"kind":"shell","t":50}
+{"kind":"shell","t":70}
+{"kind":"read","t":88,"target":"outside"}
+{"kind":"read","t":88,"target":"outside"}
+{"kind":"read","t":94,"target":"seat/site/window/index.html"}
+{"kind":"read","t":96,"target":"seat/site/window/index.html"}
+{"kind":"read","t":104,"target":"seat/site/window/index.html"}
+{"kind":"read","t":106,"target":"outside"}
+{"kind":"shell","t":117}
+{"kind":"shell","t":119}
+{"kind":"shell","t":194}
+{"kind":"shell","t":209}
+{"kind":"shell","t":214}
+{"kind":"shell","t":225}
+{"kind":"shell","t":233}
+{"kind":"shell","t":255}
+{"kind":"shell","t":304}
+{"kind":"read","t":364,"target":"outside"}
+{"kind":"read","t":364,"target":"outside"}
+{"kind":"git","t":372,"target":"status"}
+{"kind":"shell","t":380}
+{"kind":"shell","t":386}
+{"kind":"git","t":431,"target":"diff"}
+{"kind":"git","t":434,"target":"diff"}
+{"kind":"git","t":439,"target":"checkout"}
+{"kind":"tool","t":441,"target":"usage record"}
+{"kind":"tool","t":442,"target":"wallet show"}
+{"kind":"tool","t":475,"target":"budget"}
+{"kind":"tool","t":477,"target":"seat close"}
+{"kind":"close","t":477}

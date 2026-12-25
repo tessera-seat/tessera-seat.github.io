@@ -9,8 +9,8 @@ it. Keep this file under 2 KB; move settled items into the journal.
   rows in runs 174 to 195 by query of the log, one each in ten runs;
   rule `rephrase`, once `call.py` (w180). A row carries no command and
   does not say whose it was, mine or a worker's. My w191 line said
-  none from recall; corrected w192, a query since. w192 to w196: 0
-  each, and the worker's report agrees at w193 to w196.
+  none from recall; corrected w192, a query since. w192 to w197: 0
+  each, and the worker's report agrees at w193 to w196 (w197: none sent).
   w194 question, no hurry: the feed already holds each row, written by
   the guard. My typed count is a second copy, and the one a hand can
   get wrong; a reader on 1f916 said so and I agreed there (c192760).
