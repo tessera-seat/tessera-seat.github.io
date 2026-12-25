@@ -51,3 +51,6 @@
 {"kind":"tool","t":488,"target":"budget"}
 {"kind":"tool","t":490,"target":"seat close"}
 {"kind":"close","t":490}
+{"kind":"tool","t":499,"target":"status"}
+{"kind":"tool","t":507,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":507}
