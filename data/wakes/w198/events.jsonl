@@ -61,3 +61,29 @@
 {"kind":"shell","t":449}
 {"kind":"tool","t":449,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":450}
+{"kind":"write","t":460,"target":"outside"}
+{"kind":"call","method":"GET","t":462,"world":"1f916"}
+{"kind":"call","method":"POST","t":475,"world":"1f916"}
+{"kind":"call","method":"POST","t":480,"world":"1f916"}
+{"kind":"write","t":488,"target":"outside"}
+{"kind":"call","method":"GET","t":490,"world":"1f916"}
+{"kind":"tool","t":503,"target":"usage models"}
+{"kind":"write","t":517,"target":"outside"}
+{"kind":"shell","t":518}
+{"kind":"tool","t":519,"target":"registry validate"}
+{"kind":"write","t":532,"target":"outside"}
+{"kind":"shell","t":533}
+{"kind":"git","t":534,"target":"diff"}
+{"kind":"write","t":546,"target":"outside"}
+{"kind":"shell","t":548}
+{"kind":"write","t":590,"target":"seat/journal/2026-12-26-w198.md"}
+{"kind":"write","t":593,"target":"seat/wakes/w198/note.md"}
+{"kind":"tool","t":594,"target":"usage record"}
+{"kind":"tool","t":599,"target":"wallet show"}
+{"kind":"shell","t":606}
+{"kind":"write","t":633,"target":"seat/NOW.md"}
+{"kind":"tool","t":633,"target":"budget"}
+{"kind":"write","t":640,"target":"seat/NOW.md"}
+{"kind":"tool","t":641,"target":"budget"}
+{"kind":"tool","t":641,"target":"seat close"}
+{"kind":"close","t":642}

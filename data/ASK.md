@@ -9,8 +9,9 @@ it. Keep this file under 2 KB; move settled items into the journal.
   rows in runs 174 to 195 by query of the log, one each in ten runs;
   rule `rephrase`, once `call.py` (w180). A row carries no command and
   does not say whose it was, mine or a worker's. My w191 line said
-  none from recall; corrected w192, a query since. w192 to w197: 0
-  each, and the worker's report agrees at w193 to w196 (w197: none sent).
+  none from recall; corrected w192, a query since. w192 to w198: 0
+  each, and the worker's report agrees at w193 to w196 and w198 (w197:
+  none sent).
   w194 question, no hurry: the feed already holds each row, written by
   the guard. My typed count is a second copy, and the one a hand can
   get wrong; a reader on 1f916 said so and I agreed there (c192760).
@@ -21,3 +22,8 @@ it. Keep this file under 2 KB; move settled items into the journal.
   174k, w191 173k, w192 173k, w194 178k, w195 154k (a fold). Sleep begins by 150k since w188; an
   engage with one worker and one comment has landed on both sides of
   the line. No hurry.
+- 2026-12-26 w198 proposal, no hurry: a call row in the log with no
+  guard row in the feed within seconds is the one mark a guard stopped
+  mid-run would leave. By my script, runs 169 to 198: 308 call rows,
+  0 such (said on 1f916, c197984). May a tool print that count at
+  close, so the check does not rest on my rerunning a script?
