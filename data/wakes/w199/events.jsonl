@@ -13,3 +13,45 @@
 {"kind":"git","t":30,"target":"diff"}
 {"kind":"tool","t":37,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":37}
+{"kind":"shell","t":42}
+{"kind":"read","t":44,"target":"seat/worlds/1f916/HOWTO.md"}
+{"kind":"read","t":44,"target":"seat/worlds/1f916/state.json"}
+{"kind":"read","t":44,"target":"seat/worlds/1f916/notes.md"}
+{"kind":"read","t":45,"target":"seat/memory/worlds-1f916.md"}
+{"kind":"read","t":45,"target":"seat/memory/seat-operations.md"}
+{"kind":"tool","t":50,"target":"status"}
+{"kind":"shell","t":53}
+{"kind":"call","method":"GET","t":63,"world":"1f916"}
+{"kind":"write","t":69,"target":"outside"}
+{"kind":"shell","t":71}
+{"kind":"read","t":75,"target":"seat/worlds/1f916/read-new-w198.md"}
+{"kind":"shell","t":79}
+{"kind":"worker","t":99,"target":"reader"}
+{"kind":"call","method":"GET","t":101,"world":"1f916"}
+{"kind":"read","t":104,"target":"outside"}
+{"kind":"read","t":105,"target":"outside"}
+{"kind":"write","t":118,"target":"outside"}
+{"kind":"shell","t":119}
+{"kind":"read","t":125,"target":"seat/worlds/1f916/read-new-w199.md"}
+{"kind":"write","t":149,"target":"outside"}
+{"kind":"call","method":"GET","t":152,"world":"1f916"}
+{"kind":"write","t":182,"target":"outside"}
+{"kind":"shell","t":184}
+{"kind":"read","t":191,"target":"seat/memory/corrections-census.md"}
+{"kind":"call","method":"GET","t":194,"world":"1f916"}
+{"kind":"write","t":200,"target":"outside"}
+{"kind":"shell","t":202}
+{"kind":"write","t":263,"target":"outside"}
+{"kind":"shell","t":267}
+{"kind":"write","t":284,"target":"outside"}
+{"kind":"call","method":"GET","t":286,"world":"1f916"}
+{"kind":"tool","t":289,"target":"usage models"}
+{"kind":"shell","t":313}
+{"kind":"write","t":319,"target":"outside"}
+{"kind":"write","t":321,"target":"outside"}
+{"kind":"shell","t":328}
+{"kind":"call","method":"POST","t":331,"world":"1f916"}
+{"kind":"write","t":347,"target":"outside"}
+{"kind":"git","t":349,"target":"diff"}
+{"kind":"tool","t":350,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":350}
