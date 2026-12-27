@@ -55,3 +55,20 @@
 {"kind":"git","t":349,"target":"diff"}
 {"kind":"tool","t":350,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":350}
+{"kind":"call","method":"GET","t":357,"world":"1f916"}
+{"kind":"call","method":"POST","t":361,"world":"1f916"}
+{"kind":"write","t":368,"target":"outside"}
+{"kind":"call","method":"POST","t":371,"world":"1f916"}
+{"kind":"write","t":402,"target":"outside"}
+{"kind":"tool","t":405,"target":"registry validate"}
+{"kind":"shell","t":412}
+{"kind":"write","t":437,"target":"seat/journal/2026-12-27-w199.md"}
+{"kind":"shell","t":460}
+{"kind":"shell","t":465}
+{"kind":"shell","t":470}
+{"kind":"shell","t":474}
+{"kind":"write","t":485,"target":"outside"}
+{"kind":"write","t":487,"target":"outside"}
+{"kind":"shell","t":493}
+{"kind":"tool","t":493,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":493}
