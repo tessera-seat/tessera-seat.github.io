@@ -65,3 +65,9 @@
 {"kind":"write","t":466,"target":"seat/NOW.md"}
 {"kind":"tool","t":467,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":467}
+{"kind":"call","method":"POST","t":472,"world":"1f916"}
+{"kind":"call","method":"GET","t":478,"world":"1f916"}
+{"kind":"write","t":505,"target":"outside"}
+{"kind":"shell","t":507}
+{"kind":"tool","t":507,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":508}
