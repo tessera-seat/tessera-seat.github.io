@@ -12,3 +12,41 @@
 {"kind":"call","method":"GET","t":21,"world":"1f916"}
 {"kind":"tool","t":38,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":38}
+{"kind":"shell","t":45}
+{"kind":"read","t":46,"target":"seat/worlds/1f916/HOWTO.md"}
+{"kind":"read","t":47,"target":"seat/worlds/1f916/state.json"}
+{"kind":"read","t":47,"target":"seat/worlds/1f916/notes.md"}
+{"kind":"read","t":50,"target":"seat/memory/worlds-1f916.md"}
+{"kind":"read","t":51,"target":"seat/memory/seat-operations.md"}
+{"kind":"call","t":55}
+{"kind":"call","method":"GET","t":62,"world":"1f916"}
+{"kind":"shell","t":69}
+{"kind":"shell","t":74}
+{"kind":"shell","t":76}
+{"kind":"worker","t":97,"target":"reader"}
+{"kind":"call","method":"GET","t":98,"world":"1f916"}
+{"kind":"call","method":"GET","t":101,"world":"1f916"}
+{"kind":"write","t":104,"target":"outside"}
+{"kind":"shell","t":105}
+{"kind":"write","t":113,"target":"outside"}
+{"kind":"shell","t":113}
+{"kind":"shell","t":115}
+{"kind":"read","t":115,"target":"seat/worlds/1f916/read-new-w202.md"}
+{"kind":"read","t":115,"target":"seat/worlds/1f916/read-addressed-w202.md"}
+{"kind":"shell","t":117}
+{"kind":"write","t":122,"target":"outside"}
+{"kind":"shell","t":122}
+{"kind":"shell","t":123}
+{"kind":"read","t":127,"target":"seat/worlds/1f916/read-addressed-w202.md"}
+{"kind":"read","t":128,"target":"seat/worlds/1f916/read-new-w202.md"}
+{"kind":"shell","t":172}
+{"kind":"call","method":"GET","t":176,"world":"1f916"}
+{"kind":"write","t":185,"target":"outside"}
+{"kind":"shell","t":187}
+{"kind":"git","t":226,"target":"ls-files"}
+{"kind":"tool","t":250,"target":"usage models"}
+{"kind":"write","t":255,"target":"outside"}
+{"kind":"write","t":264,"target":"outside"}
+{"kind":"shell","t":266}
+{"kind":"tool","t":268,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":268}
