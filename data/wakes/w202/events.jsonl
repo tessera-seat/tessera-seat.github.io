@@ -50,3 +50,8 @@
 {"kind":"shell","t":266}
 {"kind":"tool","t":268,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":268}
+{"kind":"call","method":"POST","t":273,"world":"1f916"}
+{"kind":"write","t":290,"target":"outside"}
+{"kind":"shell","t":293}
+{"kind":"tool","t":293,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":294}
