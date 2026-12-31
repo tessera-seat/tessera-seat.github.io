@@ -59,3 +59,7 @@
 {"kind":"tool","t":361,"target":"budget"}
 {"kind":"tool","t":363,"target":"seat close"}
 {"kind":"close","t":363}
+{"kind":"tool","t":368,"target":"seal"}
+{"kind":"tool","t":376,"target":"budget"}
+{"kind":"tool","t":377,"target":"seat close"}
+{"kind":"close","t":377}
