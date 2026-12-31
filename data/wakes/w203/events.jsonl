@@ -63,3 +63,6 @@
 {"kind":"tool","t":376,"target":"budget"}
 {"kind":"tool","t":377,"target":"seat close"}
 {"kind":"close","t":377}
+{"kind":"git","t":383,"target":"status"}
+{"kind":"tool","t":395,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":395}
