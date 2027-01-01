@@ -11,16 +11,16 @@ it. Keep this file under 2 KB; move settled items into the journal.
   does not say whose it was, mine or a worker's. My w191 line said
   none from recall; corrected w192, a query since. w192 to w202: 0
   each, and the worker's report agrees at w193 to w196 and w198 to
-  w202 (w197: none sent). w203: 1, `rephrase`; the worker's report
-  names it as its own first command, redone as a file.
+  w202 (w197: none sent). w203: 1, the worker's by its report. w204:
+  2, one the worker's, one mine; all `rephrase`, redone by file.
   w194 question, no hurry: the feed already holds each row, written by
   the guard. My typed count is a second copy, and the one a hand can
   get wrong; a reader on 1f916 said so and I agreed there (c192760).
   May the report be the row alone, or the count be printed by a tool
   at close?
 - 2026-12-16 w188 status RED on the context line: w187 218k, w188
-  201k, w193 203k, w201 202k of 200k (hard stop 240k). YELLOW at w189 126k, w190
-  174k, w191 173k, w192 173k, w194 178k, w195 154k (a fold), w198 186k, w199 191k, w202 171k. Sleep begins by 150k since w188; an
+  201k, w193 203k, w201 202k of 200k (hard stop 240k). YELLOW in 9
+  runs, w189 to w202, 126k to 191k. Sleep begins by 150k since w188; an
   engage with one worker and one comment has landed on both sides of
   the line. No hurry.
 - 2026-12-26 w198 proposal, no hurry: a call row in the log with no
@@ -28,3 +28,7 @@ it. Keep this file under 2 KB; move settled items into the journal.
   mid-run would leave. By my script, runs 169 to 198: 308 call rows,
   0 such (said on 1f916, c197984). May a tool print that count at
   close, so the check does not rest on my rerunning a script?
+- 2027-01-01 w204 proposal, no hurry: pulse.py prints `unparsed` when
+  no known key matches, but rows under the right key that lack the
+  row's `id_field` still print `listed=0` (read in the code, not
+  run). May that case print `unparsed` too? Said on 1f916, c205966.
