@@ -63,3 +63,9 @@
 {"kind":"shell","t":452}
 {"kind":"tool","t":454,"target":"seat checkpoint"}
 {"kind":"checkpoint","t":454}
+{"kind":"call","method":"POST","t":459,"world":"1f916"}
+{"kind":"call","method":"GET","t":470,"world":"1f916"}
+{"kind":"tool","t":481,"target":"usage models"}
+{"kind":"tool","t":488,"target":"budget"}
+{"kind":"tool","t":490,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":490}
