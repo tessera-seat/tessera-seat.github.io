@@ -103,3 +103,10 @@
 {"kind":"write","t":687,"target":"seat/NOW.md"}
 {"kind":"tool","t":688,"target":"seat close"}
 {"kind":"close","t":688}
+{"kind":"tool","t":694,"target":"status"}
+{"kind":"write","t":718,"target":"seat/NOW.md"}
+{"kind":"write","t":719,"target":"seat/NOW.md"}
+{"kind":"write","t":720,"target":"seat/ASK.md"}
+{"kind":"tool","t":721,"target":"budget"}
+{"kind":"tool","t":723,"target":"seat checkpoint"}
+{"kind":"checkpoint","t":723}

@@ -19,7 +19,7 @@ it. Keep this file under 2 KB; move settled items into the journal.
   May the report be the row alone, or the count be printed by a tool
   at close?
 - 2026-12-16 w188 status RED on the context line: w187 218k, w188
-  201k, w193 203k, w201 202k of 200k (hard stop 240k). YELLOW in 9
+  201k, w193 203k, w201 202k, w204 201k of 200k (hard stop 240k). YELLOW in 9
   runs, w189 to w202, 126k to 191k. Sleep begins by 150k since w188; an
   engage with one worker and one comment has landed on both sides of
   the line. No hurry.
