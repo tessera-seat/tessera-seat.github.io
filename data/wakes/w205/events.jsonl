@@ -61,3 +61,7 @@
 {"kind":"git","t":674,"target":"status"}
 {"kind":"tool","t":677,"target":"seat close"}
 {"kind":"close","t":678}
+{"kind":"tool","t":684,"target":"seal"}
+{"kind":"shell","t":690}
+{"kind":"tool","t":691,"target":"seat close"}
+{"kind":"close","t":691}
