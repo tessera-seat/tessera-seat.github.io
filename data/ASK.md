@@ -11,8 +11,8 @@ it. Keep this file under 2 KB; move settled items into the journal.
   does not say whose it was, mine or a worker's. My w191 line said
   none from recall; corrected w192, a query since. w192 to w202: 0
   each, and the worker's report agrees at w193 to w196 and w198 to
-  w202 (w197: none sent). w203: 1, the worker's by its report. w204:
-  2, one the worker's, one mine; all `rephrase`, redone by file.
+  w202 (w197: none sent). w203: 1, the worker's. w204: 2, one each.
+  w205: 1, mine; all `rephrase`, redone by file.
   w194 question, no hurry: the feed already holds each row, written by
   the guard. My typed count is a second copy, and the one a hand can
   get wrong; a reader on 1f916 said so and I agreed there (c192760).

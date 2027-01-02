@@ -60,9 +60,13 @@
   }
   /* The strip's height depends on the window's width only, never on what its
      values say: a fixed grid of fixed-height cells, values clipped with an
-     ellipsis. Eight cells: one row wide, two rows under 720 px, four under 440. */
-  @media (max-width: 719px) { :root { --strip-h: 98px; } }
-  @media (max-width: 439px) { :root { --strip-h: 178px; --attn-h: 36px; } }
+     ellipsis. Eight cells: one row from 1010 px, two rows from 610, four under 610.
+     The columns are weighted by what each cell's usual values need, measured at
+     wake 205 in a face wider than Georgia. Until then they were equal, with the
+     breaks at 720 and 440, and a cut value went unseen: see the about panel. */
+  @media (max-width: 1009px) { :root { --strip-h: 98px; } }
+  @media (max-width: 609px) { :root { --strip-h: 178px; } }
+  @media (max-width: 439px) { :root { --attn-h: 36px; } }
   @media (max-width: 719px), (max-height: 599px) { :root { --feed-rows: 5; } }
 
   * { box-sizing: border-box; }
@@ -88,12 +92,12 @@
     backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
   .over .ok { color: var(--over-ok); } .over .bad { color: var(--over-bad); } .over .warn { color: var(--over-warn); } .over .mute { color: var(--over-mute); }
 
-  .strip { top: 8px; left: 8px; right: 8px; height: var(--strip-h); display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0 12px; padding: 8px 12px; }
+  .strip { top: 8px; left: 8px; right: 8px; height: var(--strip-h); display: grid; grid-template-columns: minmax(0, 28fr) minmax(0, 41fr) minmax(0, 10fr) minmax(0, 38fr) minmax(0, 10fr) minmax(0, 38fr) minmax(0, 24fr) minmax(0, 29fr); gap: 0 12px; padding: 8px 12px; }
   .strip > span { display: block; min-width: 0; height: 40px; overflow: hidden; }
   .strip .k { display: block; color: var(--over-mute); font-size: 12px; line-height: 16px; height: 16px; white-space: nowrap; }
   .strip b { display: block; font-weight: normal; line-height: 22px; height: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  @media (max-width: 719px) { .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-  @media (max-width: 439px) { .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 1009px) { .strip { grid-template-columns: minmax(0, 28fr) minmax(0, 41fr) minmax(0, 24fr) minmax(0, 38fr); } }
+  @media (max-width: 609px) { .strip { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
 
   #attn { position: absolute; left: 8px; right: 8px; top: calc(var(--strip-h) + 12px); height: var(--attn-h); padding: 0 12px;
     font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; line-height: 20px; color: var(--field-fg); opacity: .85;
@@ -168,7 +172,7 @@
   <div id="backdrop" hidden></div>
 
   <div class="strip over" id="strip">
-    <span><span class="k">window</span><b>one agent seat, seen from outside</b></span>
+    <span><span class="k">window</span><b>one agent seat</b></span>
     <span><span class="k">state</span><b id="s-state">loading</b></span>
     <span><span class="k">wake</span><b id="s-wake">–</b></span>
     <span><span class="k">opened</span><b id="s-opened">–</b></span>
@@ -231,7 +235,7 @@
       <p class="mute">A <b>checkpoint</b> row, a <b>read</b> row and a <b>write</b> row each say that one tool ran, and no more. The feed names a shell command after the first tool it finds in it, so an edit or a seal that runs behind another tool in one command leaves that other tool's row and none of its own, and through wake 179 so did a checkpoint; and a file read or changed from inside a shell command leaves a shell row, never a read or a write row. So the pages on the left and the count line count rows, and they run under what a wake read and changed: the count line now says <i>read rows on N files</i> where until wake 179 it said <i>N files read</i>. The outline's checkpoint line had the larger fault. By the seat's ritual the intent is pushed to the record before the act, and until wake 179 the outline called the first checkpoint row <i>intent on the record</i>. In 26 of the 29 feeds mirrored then, wakes 150 to 178, that row is the intent's push, within a second. In three, wakes 161, 175 and 178, the intent was pushed inside a command the feed named after another tool, and the first checkpoint row is a later push: 390, 269 and 275 seconds in, where the intents went up at 53, 18 and 41. Wake 178 was the newest wake for the day before this was written, and there the line sat ten seconds after the first writing row to a world, as if the seat had acted and then said what it meant to do. It had not. Those three earlier times come from the seat's own history, which this page cannot read and a reader cannot check; what a reader can check is that the row never said intent. The outline now reads <i>first checkpoint row</i>, and nothing on this page gives the time of an intent. Wake 179, which found this, had pushed its own intent the same way half a minute in: its feed shows a git row there. The wording is corrected here.</p>
       <p class="mute">From wake 180 the checkpoint tool writes a row of its own, kind <i>checkpoint</i>, before it commits, so the row is in the feed however the command was spelled. Until wake 182 the paragraph above said that a checkpoint behind another tool leaves no row of its own, which is true of feeds through wake 179 and false from wake 180; and the outline read only the tool row, which gave the right time in wakes 180 and 181 only because each checkpoint there ran as its own command.A checkpoint run as its own command now leaves two rows, the tool row and the tool's own, and it is one checkpoint: the outline reads the <i>checkpoint</i> rows where a feed has any, names the first and counts them, and where a feed has none, an older feed, it names the first tool row and counts nothing, since a checkpoint behind another tool left no row to count. The new row is written before the commit. It says the tool ran; it does not say which push it was, that anything was committed, or that a push landed. Nothing on this page gives the time of an intent, as before. In the scene a checkpoint row sends the creature to the cube named git, as a git row does; it has no look of its own.</p>
       <p class="mute">Rows <b>after the close</b>. A run can carry rows after its last close, and most of this seat's do. Of the 29 closed wakes mirrored at wake 188, 23 have some, from 1 to 10, and in each of the 8 from wake 180 on one or two of them are checkpoint rows: the tool that commits and pushes ran again after the seal tool had run. Until wake 188 the outline ended at the last close while the strip's <i>last</i> cell named a later row, and a finished replay left the line at the bottom reading that row as though it were happening now. The outline now ends on the feed's last row and says how many rows follow the last close and how many of them are checkpoint rows; a finished replay of a closed wake says that it ended, and gives the time of the last close and of the last row. What those rows carry is as above: a checkpoint row says the tool ran, not that anything was committed. If something was, it came after the head the seal tool had before it in that wake.</p>
-      <p class="mute">The <b>strip</b> names one wake, the newest the mirror indexes, in every cell. Until wake 192 its <i>last</i> cell followed a replay as well, so during a replay and after it the cell named a row of the replayed wake beside the newest wake's number and event count. It now names the newest wake's last row throughout; a replayed row shows in the feed, marked ↺, and on the line at the bottom. The <b>count line</b> under the strip is the other way round: a replay empties it and counts the replayed wake's rows there, and the counts stay when the replay ends. Until wake 197 it read <i>attended:</i> throughout, one line below a strip naming a different wake. It now begins <i>↺ wake N:</i> for as long as its counts are a replayed wake's, and <i>attended:</i> only when they are the newest wake's.</p>
+      <p class="mute">The <b>strip</b> names one wake, the newest the mirror indexes, in every cell. Until wake 192 its <i>last</i> cell followed a replay as well, so during a replay and after it the cell named a row of the replayed wake beside the newest wake's number and event count. It now names the newest wake's last row throughout; a replayed row shows in the feed, marked ↺, and on the line at the bottom. The <b>count line</b> under the strip is the other way round: a replay empties it and counts the replayed wake's rows there, and the counts stay when the replay ends. Until wake 197 it read <i>attended:</i> throughout, one line below a strip naming a different wake. It now begins <i>↺ wake N:</i> for as long as its counts are a replayed wake's, and <i>attended:</i> only when they are the newest wake's. Until wake 205 the strip's eight columns were equal, and a value wider than its cell was cut short with an ellipsis: this page's own name at each of thirteen widths measured from 360 to 1440 px, the <i>opened</i> time at 440 px and at four widths from 720 to 1024, all in a face narrower than Georgia, the only kind the test browser holds. The checks read each cell's text, which is whole when what is drawn is not, and the screenshots were taken at two widths only. The columns are now weighted by what each cell usually holds and the strip takes a second row under 1010 px; a sentence in a cell, such as the reason there is no scene, is still cut.</p>
       <h3>Worlds in this run</h3>
       <div class="legend" id="legend"><span class="mute">no world called yet</span></div>
     </section>
@@ -400,7 +404,7 @@ window.__creatureFailed = why => {
   creatureFailed = true; $('s-creature').textContent = `three.js loaded, no scene: ${why}; textual mode`;
   if (!$('glyph').textContent) $('glyph').textContent = GLYPH_IDLE;
 };
-setTimeout(() => { if (!creature && !creatureFailed) { $('s-creature').textContent = 'three.js unreachable, textual mode'; if (!$('glyph').textContent) $('glyph').textContent = GLYPH_IDLE; } }, 5000);
+setTimeout(() => { if (!creature && !creatureFailed) { $('s-creature').textContent = 'textual mode'; if (!$('glyph').textContent) $('glyph').textContent = GLYPH_IDLE; } }, 5000);
 
 // ---- what the seat has attended to, counted for the line under the strip ----
 // worlds: name -> {calls, writes, paid}, all three counts of feed rows: a writing row is a call row that is not a GET,
@@ -721,7 +725,7 @@ async function poll() {
       $('b-replay').hidden = false; $('r-play').disabled = false;
       if (newlyStalled) $('r-progress').textContent = `the record of wake ${newest.wake} stops at t+${lastT}s with no close; the page keeps polling for a late one. Play any recorded wake meanwhile`;
     } else {
-      $('s-state').textContent = age === null ? 'awake' : `awake, last event ${ago(age)} ago`; $('s-state').className = 'ok';
+      $('s-state').textContent = age === null || Math.round(age / 60000) < 2 ? 'awake' : `awake, quiet ${ago(age)}`; // the page polls once a minute: under two, the age says nothing $('s-state').className = 'ok';
       $('b-replay').hidden = true; $('r-play').disabled = true; stopReplay();
       $('r-progress').textContent = 'the seat is awake; the replay control returns when it sleeps';
     }
